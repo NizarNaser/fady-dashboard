@@ -13,7 +13,7 @@
     "framer-motion": "^12.23.12",
     "i18next": "^25.3.6",
     "mongoose": "^8.16.3",
-    "next": "15.4.1",
+    "next": "15.4.10",
     "next-auth": "^4.24.11",
     "next-i18next": "^15.4.2",
     "next-intl": "^4.3.4",
